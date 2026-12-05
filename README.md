@@ -126,6 +126,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0678-valid-parenthesis-string](https://github.com/Sneha21Roy/LeetCode/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Sneha21Roy/LeetCode/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Sneha21Roy/LeetCode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Sneha21Roy/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -251,6 +252,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1763-longest-nice-substring](https://github.com/Sneha21Roy/LeetCode/tree/main/1763-longest-nice-substring/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/Sneha21Roy/LeetCode/tree/main/1768-merge-strings-alternately/) | Easy |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/Sneha21Roy/LeetCode/tree/main/2269-find-the-k-beauty-of-a-number/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Sneha21Roy/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sneha21Roy/LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
@@ -565,6 +567,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1701-average-waiting-time](https://github.com/Sneha21Roy/LeetCode/tree/main/1701-average-waiting-time/) | Medium |
 | [2022-convert-1d-array-into-2d-array](https://github.com/Sneha21Roy/LeetCode/tree/main/2022-convert-1d-array-into-2d-array/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Sneha21Roy/LeetCode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Sneha21Roy/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Sneha21Roy/LeetCode/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 ## Number Theory
 | Problem Name | Difficulty |
